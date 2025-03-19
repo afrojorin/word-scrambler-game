@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Scramble Game</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Word Scramble Game</h1>
+    <div class="game-box">
+      <p id="scrambled-word"></p>
+      <input type="text" id="user-input" placeholder="Type your guess here">
+      <div class="buttons">
+        <button id="submit-btn">Submit</button>
+        <button id="refresh-btn">Refresh</button>
+      </div>
+      <p id="result"></p>
+      <p>Time Left: <span id="timer">40</span>s</p>
+      <p>Score: <span id="score">0</span></p>
+    </div>
+  </div>
+
+  <!-- Popup for game over -->
+  <div id="game-over-popup" class="popup">
+    <div class="popup-content">
+      <h2>Game Over!</h2>
+      <p>Your final score is <span id="final-score">0</span></p>
+      <button id="play-again-btn">Play Again</button>
+    </div>
+  </div>
+
+  <audio id="correct-sound" src="correct.mp3"></audio>
+  <audio id="wrong-sound" src="wrong.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
