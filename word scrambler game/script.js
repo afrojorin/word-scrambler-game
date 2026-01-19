@@ -1,7 +1,6 @@
 const words = [
-    "apple", "banana", "cherry", "orange", "grape", "lemon", "melon", "peach", "pear", "kiwi",
-    "strawberry", "blueberry", "raspberry", "pineapple", "mango", "papaya", "coconut", "apricot", "plum", "fig",
-    "lime", "guava", "dragonfruit", "passionfruit", "lychee", "pomegranate", "blackberry", "cranberry", "elderberry", "mulberry"
+    "car", "bicycle", "motorcycle", "Bus", "Truck", "Van", "Taxi", "Train", "Subway", "Police Car",
+    "Ambulance", "Fire engine", "Tractor", "Boat", "Ship", "Ferry", "Yacht", "Airplane", "Helicopter", "
   ];
   
   let scrambledWord = "";
@@ -98,4 +97,5 @@ const words = [
   playAgainBtn.addEventListener("click", resetGame);
   
   // Start the game when the page loads
+
   startGame();
